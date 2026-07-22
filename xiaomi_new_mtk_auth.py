@@ -453,7 +453,7 @@ class XiaomiMtkTool:
 
         result = self.RetrieveEncryptData(
             self,
-            "/api/v1/mtk/flash/ahaFlash",
+            "/api/v1/flash/ahaFlash",
             mtk_data
         ).add_nonce().run()
         
