@@ -16,9 +16,9 @@
 2 - 获取登录token app(来自RohitVerma882):
 [mi_account](https://www.123865.com/s/Q0TTjv-DEE13)
 
-ps：我们目前尚不知道请求设备token是用哪个，Ag开头的码我们提交过提示"没刷机权限"，其他token提示更新工具。需自行测试！
+ps：好了，这是目前最终版本了正常请求sig，pcid替换请看434行! 如果在公开网站或工具使用此脚本或参考代码，请在公开内容参考作者谢谢
 
-更新：支持新设备
+更新：更新pcid
 
 ## 作者:
 [BEICHEN](https://space.bilibili.com/9784369)
